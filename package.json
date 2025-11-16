@@ -1,0 +1,34 @@
+{
+  "name": "ai-assignment-2",
+  "version": "1.0.0",
+  "description": "AI Assignment 2 - Image Dataset Cleaning and Statistics",
+  "main": "dist/main-assignment2.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main-assignment2.js",
+    "dev": "ts-node src/main-assignment2.ts",
+    "test": "ts-node src/test-processing.ts",
+    "clean": "rimraf dist/*",
+    "check-db": "node check-db.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "sharp": "^0.32.0",
+    "better-sqlite3": "^8.7.0",
+    "tensorflow-helpers": "file:./local_modules/tensorflow-helpers",
+    "quick-erd": "file:./local_modules/quick-erd", 
+    "better-sqlite3-proxy": "file:./local_modules/better-sqlite3-proxy",
+    "@tensorflow/tfjs-node": "^4.15.0",
+    "fs-extra": "^11.1.1",
+    "image-hash": "^4.2.1",
+    "canvas": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/fs-extra": "^11.0.4",
+    "typescript": "^5.2.0",
+    "ts-node": "^10.9.0",
+    "rimraf": "^5.0.0"
+  }
+}
