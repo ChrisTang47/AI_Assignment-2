@@ -6,3 +6,5 @@ dist/
 Thumbs.db
 *.tmp
 *.temp
+building_dataset/
+cleaned_dataset/
