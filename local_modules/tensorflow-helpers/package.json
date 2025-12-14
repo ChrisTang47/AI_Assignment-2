@@ -1,0 +1,6 @@
+{
+  "name": "tensorflow-helpers",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "TensorFlow helpers for image classification"
+}

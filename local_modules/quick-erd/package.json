@@ -1,0 +1,7 @@
+{
+  "name": "quick-erd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "description": "Quick ERD generator for database design"
+}
