@@ -1,0 +1,66 @@
+{
+  "totalImages": 8593,
+  "uniqueDomains": 4,
+  "estimatedPages": 344,
+  "topDomains": [
+    {
+      "domain": "images.pexels.com",
+      "imageCount": 3902,
+      "percentage": "45.41"
+    },
+    {
+      "domain": "encrypted-tbn0.gstatic.com",
+      "imageCount": 2105,
+      "percentage": "24.50"
+    },
+    {
+      "domain": "images.unsplash.com",
+      "imageCount": 1857,
+      "percentage": "21.61"
+    },
+    {
+      "domain": "plus.unsplash.com",
+      "imageCount": 729,
+      "percentage": "8.48"
+    }
+  ],
+  "styleSourceStats": {
+    "art-deco": {
+      "totalImages": 654,
+      "uniqueDomains": 4
+    },
+    "baroque": {
+      "totalImages": 198,
+      "uniqueDomains": 4
+    },
+    "classical": {
+      "totalImages": 192,
+      "uniqueDomains": 3
+    },
+    "contemporary": {
+      "totalImages": 341,
+      "uniqueDomains": 4
+    },
+    "gothic": {
+      "totalImages": 164,
+      "uniqueDomains": 4
+    },
+    "minimalist": {
+      "totalImages": 360,
+      "uniqueDomains": 4
+    },
+    "modern": {
+      "totalImages": 208,
+      "uniqueDomains": 4
+    },
+    "renaissance": {
+      "totalImages": 202,
+      "uniqueDomains": 4
+    }
+  },
+  "sourceDiversity": {
+    "top5Share": "100.0",
+    "concentration": "high",
+    "diversity": "fair"
+  }
+}

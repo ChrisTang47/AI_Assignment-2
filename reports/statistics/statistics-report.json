@@ -1,0 +1,118 @@
+{
+  "totalImages": 8593,
+  "validImages": 0,
+  "invalidImages": 770,
+  "duplicates": 0,
+  "uniqueImages": 0,
+  "styleBreakdown": [
+    {
+      "style": "art-deco",
+      "totalImages": 654,
+      "validImages": 0,
+      "invalidImages": 276,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5658274847266552,
+      "averageSize": 27256,
+      "minSize": 5177,
+      "maxSize": 51191
+    },
+    {
+      "style": "baroque",
+      "totalImages": 198,
+      "validImages": 0,
+      "invalidImages": 75,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5777636664352103,
+      "averageSize": 32071,
+      "minSize": 17694,
+      "maxSize": 50513
+    },
+    {
+      "style": "classical",
+      "totalImages": 192,
+      "validImages": 0,
+      "invalidImages": 31,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.6022312261514068,
+      "averageSize": 30679,
+      "minSize": 14448,
+      "maxSize": 50459
+    },
+    {
+      "style": "contemporary",
+      "totalImages": 341,
+      "validImages": 0,
+      "invalidImages": 190,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5494700486608401,
+      "averageSize": 26328,
+      "minSize": 4623,
+      "maxSize": 50449
+    },
+    {
+      "style": "gothic",
+      "totalImages": 164,
+      "validImages": 0,
+      "invalidImages": 30,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5990497972442755,
+      "averageSize": 30384,
+      "minSize": 12502,
+      "maxSize": 51044
+    },
+    {
+      "style": "minimalist",
+      "totalImages": 360,
+      "validImages": 0,
+      "invalidImages": 97,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5731386468758615,
+      "averageSize": 21378,
+      "minSize": 2497,
+      "maxSize": 50334
+    },
+    {
+      "style": "modern",
+      "totalImages": 208,
+      "validImages": 0,
+      "invalidImages": 5,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.6051295534596677,
+      "averageSize": 24622,
+      "minSize": 6605,
+      "maxSize": 50665
+    },
+    {
+      "style": "renaissance",
+      "totalImages": 202,
+      "validImages": 0,
+      "invalidImages": 66,
+      "duplicates": 0,
+      "uniqueImages": 0,
+      "averageQuality": 0.5879417193345597,
+      "averageSize": 34392,
+      "minSize": 14196,
+      "maxSize": 49734
+    }
+  ],
+  "qualityDistribution": {
+    "excellent": 0,
+    "good": 0,
+    "fair": 0,
+    "poor": 0
+  },
+  "sizeDistribution": {
+    "verySmall": 0,
+    "small": 0,
+    "medium": 0,
+    "large": 0,
+    "veryLarge": 0
+  }
+}

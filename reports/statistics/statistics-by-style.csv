@@ -1,0 +1,9 @@
+Style,Total,Valid,Invalid,Duplicates,Unique,Avg Quality,Avg Size (bytes),Min Size,Max Size
+art-deco,654,0,276,0,0,0.566,27256,5177,51191
+baroque,198,0,75,0,0,0.578,32071,17694,50513
+classical,192,0,31,0,0,0.602,30679,14448,50459
+contemporary,341,0,190,0,0,0.549,26328,4623,50449
+gothic,164,0,30,0,0,0.599,30384,12502,51044
+minimalist,360,0,97,0,0,0.573,21378,2497,50334
+modern,208,0,5,0,0,0.605,24622,6605,50665
+renaissance,202,0,66,0,0,0.588,34392,14196,49734

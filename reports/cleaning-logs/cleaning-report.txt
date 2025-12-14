@@ -1,0 +1,44 @@
+
+╔════════════════════════════════════════════════════════════╗
+║               圖像數據集清理報告                            ║
+╚════════════════════════════════════════════════════════════╝
+
+��� 總計統計:
+   ├─ 總圖像數: 2,319
+   ├─ 有效圖像: 1,549 (66.8%)
+   ├─ 無效圖像: 770 (33.2%)
+   └─ 重複圖像: 0 (0.0%)
+
+��� 清理效果:
+   ├─ 處理記錄: 2,319
+   ├─ 錯誤數量: 770
+   └─ 成功率: 100.0%
+
+��� 數據庫改進:
+   ├─ 新增文件大小記錄
+   ├─ 新增重複檢測標記
+   ├─ 新增質量評分系統
+   └─ 新增驗證狀態追蹤
+
+
+⚠️  錯誤詳情 (顯示前 10 個):
+   1. Missing file: building_dataset\processed\modern\modern_processed_35.jpg
+   2. Missing file: building_dataset\processed\modern\modern_processed_42.jpg
+   3. Missing file: building_dataset\processed\modern\modern_processed_70.jpg
+   4. Missing file: building_dataset\processed\modern\modern_processed_80.jpg
+   5. Missing file: building_dataset\processed\modern\modern_processed_198.jpg
+   6. Missing file: building_dataset\processed\classical\classical_processed_246.jpg
+   7. Missing file: building_dataset\processed\classical\classical_processed_259.jpg
+   8. Missing file: building_dataset\processed\classical\classical_processed_264.jpg
+   9. Missing file: building_dataset\processed\classical\classical_processed_275.jpg
+   10. Missing file: building_dataset\processed\classical\classical_processed_276.jpg
+   ... 和 760 個其他錯誤
+
+
+��� 建議:
+   • 檢查並修復 770 個無效的圖像文件
+   • 定期運行清理流程以維護數據質量
+   • 考慮設置自動化清理排程
+   • 監控數據庫大小和性能
+
+報告生成時間: 27/11/2025 上午6:54:04

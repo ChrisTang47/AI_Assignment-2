@@ -1,0 +1,17 @@
+{
+  "totalProcessed": 1549,
+  "totalClassified": 1549,
+  "buildingImages": 0,
+  "nonBuildingImages": 1549,
+  "buildingPercentage": 0,
+  "averageConfidence": 0.006583221001806684,
+  "averageProcessingTime": 652.4699806326662,
+  "styleDistribution": {},
+  "modelInfo": {
+    "name": "MobileNet",
+    "version": "V2 (Alpha 1)",
+    "backend": "cpu"
+  },
+  "timestamp": "2025-11-26T22:54:04.117Z",
+  "processingDuration": 1083.246
+}

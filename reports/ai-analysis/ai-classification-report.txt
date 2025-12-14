@@ -1,0 +1,27 @@
+======================================================================
+AI IMAGE CLASSIFICATION REPORT (Transfer Learning)
+======================================================================
+
+Model Information:
+----------------------------------------------------------------------
+Model: MobileNet V2 (Alpha 1)
+Backend: cpu
+Transfer Learning: Yes (pretrained on ImageNet 1000 classes)
+Timestamp: 2025-11-26T22:54:04.117Z
+
+Classification Results:
+----------------------------------------------------------------------
+Total Images Classified: 1549
+Building Images: 0 (0.0%)
+Non-Building Images: 1549
+Average Confidence: 0.007
+
+Performance Metrics:
+----------------------------------------------------------------------
+Average Processing Time: 652ms per image
+Total Processing Duration: 18.1 minutes
+
+======================================================================
+Transfer Learning Method: MobileNet V2 with ImageNet weights
+Classification Approach: Building vs Non-Building Detection
+======================================================================
